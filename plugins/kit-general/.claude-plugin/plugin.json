@@ -1,0 +1,11 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "kit-general",
+  "version": "1.0.0",
+  "description": "Agente general y 12 skills revisadas: diagnóstico macro, divisas y materias primas con datos de FRED; gs_quant; investigación en plataformas; edición de textos; ilustraciones técnicas; y un planificador de skills.",
+  "author": {
+    "name": "mn526zwwfc-sketch"
+  },
+  "license": "MIT",
+  "keywords": ["finance", "macro", "fred", "gs-quant", "agents", "skills"]
+}

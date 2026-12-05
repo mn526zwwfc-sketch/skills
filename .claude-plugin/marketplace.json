@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kit-mn526zwwfc",
+  "description": "Skills y agentes revisados de mn526zwwfc-sketch.",
+  "owner": {
+    "name": "mn526zwwfc-sketch"
+  },
+  "plugins": [
+    {
+      "name": "kit-general",
+      "description": "Agente general y 12 skills revisadas (diagnóstico macro con FRED, gs_quant, investigación, edición de textos, ilustraciones, planificador de skills).",
+      "source": "./plugins/kit-general",
+      "category": "productivity"
+    },
+    {
+      "name": "day-trader-skill",
+      "description": "Las 11 skills de day trading de Jake Schincariol (MIT), versión 2.0.1 con el calendario de la bolsa de Nueva York calculado por reglas hasta 2100.",
+      "source": "./plugins/day-trader-skill",
+      "category": "productivity",
+      "homepage": "https://github.com/Jakeschincariol/day-trader-skill"
+    }
+  ]
+}
