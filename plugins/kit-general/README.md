@@ -16,6 +16,9 @@ el calendario de la bolsa de Nueva York calculado por reglas de 2022 a 2100.
 /plugin install day-trader-skill@kit-mn526zwwfc
 ```
 
+Mientras el kit no esté en la rama principal, indica la rama al agregar el marketplace:
+`/plugin marketplace add mn526zwwfc-sketch/skills#claude/day-trader-skill-plugin-updscs`.
+
 Si ya tienes `day-trader-skill` del autor, quítalo antes para no tener las skills dos
 veces: `/plugin uninstall day-trader-skill@day-trader-skill`. Tu presupuesto sigue en
 `trader/config.json` de tu proyecto.
