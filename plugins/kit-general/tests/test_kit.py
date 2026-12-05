@@ -11,7 +11,8 @@ KIT = os.path.join(os.path.dirname(__file__), "..")
 REPO = os.path.join(KIT, "..", "..")
 DAY = os.path.join(REPO, "plugins", "day-trader-skill")
 # Lo que el agente nombra y vive fuera de este repo, a propósito
-EXTERNOS = {"comite-fincept", "fincept-fondo", "fincept-*", "fincept-lite/", "trader-broker"}
+EXTERNOS = {"comite-fincept", "fincept-fondo", "fincept-*", "fincept-lite/", "trader-broker",
+            "quant-finance-research"}
 
 
 def frontmatter(path):

@@ -46,6 +46,10 @@ El agente también sabe usar el plugin `fincept-fondo` (skill `comite-fincept` y
 agentes) cuando está instalado y el repo FinceptTerminal está abierto. No se copia aquí:
 es AGPL y depende de ese repo.
 
+Con el repo `quant-finance-research` abierto, el agente deja el trabajo a los 15 agentes y
+los comandos del proyecto (`/buscar`, `/investigar`, `/estrategia`, `/comite`, `/evaluar-ab`)
+y aplica sus reglas: candado, SEC solo en tiempo real, prueba A/B y registro de intentos.
+
 ## Pruebas
 
 ```
